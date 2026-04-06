@@ -1,0 +1,1964 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>DPDP Act 2023 Read with DPDP Rules 2025 — Complete Student Handguide</title>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,wght@0,300;0,600;0,900;1,300;1,600&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&family=Fira+Code:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root {
+  --bg: #f7f5f0;
+  --bg2: #edeae2;
+  --ink: #18160f;
+  --muted: #6b6557;
+  --border: #d8d3c8;
+  --navy: #1b2c4e;
+  --navy-light: #e8ecf4;
+  --amber: #c47c1a;
+  --amber-light: #fdf3df;
+  --amber-mid: #f0d28a;
+  --green: #1a6b4e;
+  --green-light: #e8f5ef;
+  --red: #b53a1f;
+  --red-light: #fdf0ec;
+  --purple: #5c3a8c;
+  --purple-light: #f0eaf8;
+  --teal: #0f6674;
+  --teal-light: #e0f4f6;
+}
+
+* { margin:0; padding:0; box-sizing:border-box; }
+
+body {
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  background: var(--bg);
+  color: var(--ink);
+  font-size: 16px;
+  line-height: 1.78;
+}
+
+/* ══ HERO ══ */
+.hero {
+  min-height: 100vh;
+  background: var(--navy);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: flex-start;
+  padding: 80px 10vw;
+  position: relative;
+  overflow: hidden;
+}
+.hero::after {
+  content:'';
+  position:absolute;
+  right:-10%;
+  top:-10%;
+  width:600px;
+  height:600px;
+  border-radius:50%;
+  background: radial-gradient(circle, rgba(196,124,26,0.18) 0%, transparent 70%);
+  pointer-events:none;
+}
+.hero::before {
+  content:'';
+  position:absolute;
+  left:5%;
+  bottom:-15%;
+  width:500px;
+  height:500px;
+  border-radius:50%;
+  background: radial-gradient(circle, rgba(90,180,130,0.1) 0%, transparent 70%);
+  pointer-events:none;
+}
+.hero-eyebrow {
+  font-family: 'Fira Code', monospace;
+  font-size: 12px;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+  color: var(--amber);
+  margin-bottom: 28px;
+  position: relative;
+  z-index: 1;
+}
+.hero h1 {
+  font-family: 'Fraunces', serif;
+  font-size: clamp(36px, 6vw, 76px);
+  font-weight: 900;
+  color: #fff;
+  line-height: 1.05;
+  max-width: 860px;
+  position: relative;
+  z-index: 1;
+}
+.hero h1 span { color: var(--amber); font-style: italic; }
+.hero h1 .rules-tag {
+  display: block;
+  font-size: clamp(14px, 2vw, 22px);
+  color: rgba(255,255,255,0.45);
+  font-weight: 300;
+  font-style: normal;
+  margin-top: 12px;
+  letter-spacing: 2px;
+  font-family: 'Fira Code', monospace;
+}
+.hero-sub {
+  margin-top: 24px;
+  font-size: 18px;
+  font-weight: 300;
+  color: rgba(255,255,255,0.55);
+  max-width: 580px;
+  line-height: 1.6;
+  position: relative;
+  z-index: 1;
+}
+.hero-rule {
+  width: 64px;
+  height: 3px;
+  background: var(--amber);
+  margin: 36px 0;
+  position: relative;
+  z-index: 1;
+}
+.hero-pills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  position: relative;
+  z-index: 1;
+}
+.pill {
+  background: rgba(255,255,255,0.08);
+  border: 1px solid rgba(255,255,255,0.14);
+  color: rgba(255,255,255,0.75);
+  padding: 8px 20px;
+  border-radius: 999px;
+  font-size: 13px;
+  font-weight: 500;
+}
+.pill.gold { background: rgba(196,124,26,0.2); border-color: rgba(196,124,26,0.4); color: var(--amber-mid); }
+.pill.teal { background: rgba(15,102,116,0.25); border-color: rgba(15,102,116,0.4); color: #7fd4df; }
+
+/* ══ LAYOUT ══ */
+.wrap { max-width: 880px; margin: 0 auto; padding: 0 32px; }
+
+/* ══ BIG PICTURE ══ */
+.big-picture {
+  background: var(--amber);
+  padding: 72px 10vw;
+}
+.big-picture .bp-label {
+  font-family: 'Fira Code', monospace;
+  font-size: 11px;
+  letter-spacing: 4px;
+  text-transform: uppercase;
+  color: rgba(0,0,0,0.45);
+  margin-bottom: 20px;
+  display: block;
+}
+.big-picture h2 {
+  font-family: 'Fraunces', serif;
+  font-size: 34px;
+  font-weight: 900;
+  color: var(--navy);
+  margin-bottom: 28px;
+  line-height: 1.2;
+}
+.big-picture p {
+  font-size: 17px;
+  color: rgba(24,22,15,0.85);
+  margin-bottom: 16px;
+  max-width: 780px;
+  line-height: 1.82;
+}
+.big-picture p:last-child { margin-bottom: 0; }
+.big-picture strong { color: var(--navy); font-weight: 700; }
+
+/* ══ RULES BANNER ══ */
+.rules-banner {
+  background: var(--teal);
+  padding: 40px 10vw;
+  display: flex;
+  align-items: center;
+  gap: 28px;
+  flex-wrap: wrap;
+}
+.rules-banner .rb-icon { font-size: 40px; flex-shrink: 0; }
+.rules-banner .rb-body {}
+.rules-banner .rb-label {
+  font-family: 'Fira Code', monospace;
+  font-size: 10px;
+  letter-spacing: 4px;
+  text-transform: uppercase;
+  color: rgba(255,255,255,0.55);
+  margin-bottom: 6px;
+  display: block;
+}
+.rules-banner h3 {
+  font-family: 'Fraunces', serif;
+  font-size: 22px;
+  font-weight: 900;
+  color: #fff;
+  margin-bottom: 8px;
+}
+.rules-banner p {
+  font-size: 15px;
+  color: rgba(255,255,255,0.8);
+  line-height: 1.65;
+  max-width: 680px;
+}
+
+/* ══ TOC ══ */
+.toc {
+  background: var(--bg2);
+  padding: 64px 10vw;
+  border-bottom: 1px solid var(--border);
+}
+.toc h2 {
+  font-family: 'Fraunces', serif;
+  font-size: 26px;
+  font-weight: 600;
+  margin-bottom: 28px;
+}
+.toc-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  gap: 10px;
+}
+.toc-link {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  background: var(--bg);
+  border: 1px solid var(--border);
+  padding: 14px 18px;
+  text-decoration: none;
+  color: var(--ink);
+  transition: all 0.18s;
+  font-size: 14px;
+  font-weight: 500;
+}
+.toc-link:hover { background: var(--navy); color: #fff; border-color: var(--navy); }
+.toc-n {
+  font-family: 'Fraunces', serif;
+  font-size: 20px;
+  font-weight: 900;
+  color: var(--amber);
+  min-width: 26px;
+  line-height: 1;
+}
+.toc-link:hover .toc-n { color: var(--amber-mid); }
+
+/* ══ CHAPTER ══ */
+.chapter {
+  padding: 72px 10vw;
+  border-bottom: 1px solid var(--border);
+}
+.chapter:nth-child(odd) { background: var(--bg); }
+.chapter:nth-child(even) { background: var(--bg2); }
+
+.ch-label {
+  font-family: 'Fira Code', monospace;
+  font-size: 10px;
+  letter-spacing: 4px;
+  text-transform: uppercase;
+  color: var(--amber);
+  margin-bottom: 10px;
+  display: block;
+}
+.chapter h2 {
+  font-family: 'Fraunces', serif;
+  font-size: 34px;
+  font-weight: 900;
+  margin-bottom: 6px;
+  line-height: 1.15;
+}
+.chapter-intro {
+  font-size: 17px;
+  color: var(--muted);
+  margin-bottom: 36px;
+  padding-bottom: 30px;
+  border-bottom: 1px solid var(--border);
+  line-height: 1.8;
+  max-width: 720px;
+}
+.chapter h3 {
+  font-family: 'Fraunces', serif;
+  font-size: 22px;
+  font-weight: 600;
+  margin: 40px 0 14px;
+}
+.chapter h4 {
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  font-size: 15px;
+  font-weight: 700;
+  color: var(--teal);
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  margin: 28px 0 10px;
+}
+.chapter p { margin-bottom: 16px; line-height: 1.82; max-width: 740px; }
+.chapter ul { list-style: none; padding: 0; margin: 10px 0 22px; }
+.chapter ul li {
+  padding: 6px 0 6px 28px;
+  position: relative;
+  max-width: 740px;
+  line-height: 1.72;
+}
+.chapter ul li::before {
+  content: '▸';
+  position: absolute;
+  left: 0;
+  color: var(--amber);
+  font-size: 12px;
+  top: 9px;
+}
+.chapter ol.styled { list-style: none; padding: 0; counter-reset: ol; margin: 10px 0 22px; }
+.chapter ol.styled li {
+  counter-increment: ol;
+  padding: 8px 0 8px 36px;
+  position: relative;
+  max-width: 740px;
+  line-height: 1.72;
+  border-bottom: 1px solid var(--border);
+}
+.chapter ol.styled li:last-child { border-bottom: none; }
+.chapter ol.styled li::before {
+  content: counter(ol);
+  position: absolute;
+  left: 0;
+  background: var(--navy);
+  color: #fff;
+  width: 22px;
+  height: 22px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 11px;
+  font-weight: 700;
+  top: 10px;
+}
+
+/* ══ TERM BOX ══ */
+.term-box {
+  background: var(--navy-light);
+  border-left: 4px solid var(--navy);
+  padding: 14px 20px;
+  margin: 14px 0;
+  max-width: 740px;
+}
+.term-box .t-name { font-weight: 700; color: var(--navy); font-size: 15px; }
+.term-box .t-code {
+  font-family: 'Fira Code', monospace;
+  font-size: 11px;
+  color: var(--muted);
+  margin-left: 8px;
+  letter-spacing: 1px;
+}
+.term-box .t-def { font-size: 14.5px; margin-top: 5px; line-height: 1.65; }
+.term-box .t-rule {
+  display: inline-block;
+  margin-top: 8px;
+  font-family: 'Fira Code', monospace;
+  font-size: 10px;
+  background: var(--amber);
+  color: #fff;
+  padding: 2px 8px;
+  letter-spacing: 1px;
+}
+
+/* ══ EXAMPLE ══ */
+.example {
+  background: var(--amber-light);
+  border: 1px solid var(--amber-mid);
+  border-left: 4px solid var(--amber);
+  padding: 20px 24px;
+  margin: 24px 0;
+  max-width: 740px;
+}
+.example .ex-label {
+  font-family: 'Fira Code', monospace;
+  font-size: 10px;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+  color: var(--amber);
+  font-weight: 500;
+  margin-bottom: 10px;
+  display: block;
+}
+.example p { font-size: 15px; margin-bottom: 8px; max-width: none; }
+.example p:last-child { margin-bottom: 0; }
+.example strong { color: #7a4c00; }
+
+/* ══ CASE STUDY ══ */
+.case-study {
+  border: 1px solid var(--border);
+  margin: 24px 0;
+  max-width: 740px;
+  overflow: hidden;
+}
+.case-study .cs-header {
+  background: var(--navy);
+  color: #fff;
+  padding: 10px 18px;
+  font-family: 'Fira Code', monospace;
+  font-size: 10px;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+}
+.case-study .cs-body { display: grid; grid-template-columns: 1fr 1fr; }
+.case-study .cs-col { padding: 18px 20px; }
+.case-study .cs-col:first-child { border-right: 1px solid var(--border); background: var(--amber-light); }
+.case-study .cs-col:last-child { background: var(--teal-light); }
+.case-study .cs-tag {
+  font-family: 'Fira Code', monospace;
+  font-size: 10px;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  font-weight: 600;
+  margin-bottom: 8px;
+  display: block;
+}
+.case-study .cs-col:first-child .cs-tag { color: var(--amber); }
+.case-study .cs-col:last-child .cs-tag { color: var(--teal); }
+.case-study .cs-col p { font-size: 14px; margin: 0; max-width: none; line-height: 1.68; }
+
+/* ══ ANALOGY ══ */
+.analogy {
+  background: var(--green-light);
+  border: 1px solid #a8d8c0;
+  border-radius: 6px;
+  padding: 20px 24px;
+  margin: 22px 0;
+  display: flex;
+  gap: 16px;
+  max-width: 740px;
+}
+.analogy-icon { font-size: 30px; flex-shrink: 0; margin-top: 2px; }
+.analogy-body .a-label {
+  font-family: 'Fira Code', monospace;
+  font-size: 10px;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+  color: var(--green);
+  margin-bottom: 6px;
+  display: block;
+}
+.analogy-body p { font-size: 15px; margin: 0; max-width: none; line-height: 1.68; }
+
+/* ══ ALERT ══ */
+.alert {
+  background: var(--red-light);
+  border-left: 4px solid var(--red);
+  padding: 14px 20px;
+  margin: 20px 0;
+  max-width: 740px;
+}
+.alert .al-label {
+  font-family: 'Fira Code', monospace;
+  font-size: 10px;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+  color: var(--red);
+  margin-bottom: 6px;
+  display: block;
+}
+.alert p { font-size: 14.5px; margin: 0; max-width: none; }
+
+/* ══ HIGHLIGHT ══ */
+.highlight {
+  background: var(--purple-light);
+  border-left: 4px solid var(--purple);
+  padding: 14px 20px;
+  margin: 20px 0;
+  max-width: 740px;
+}
+.highlight p { font-size: 15px; margin: 0; max-width: none; line-height: 1.68; }
+.highlight strong { color: var(--purple); }
+
+/* ══ RULE CALLOUT ══ */
+.rule-callout {
+  background: var(--teal-light);
+  border-left: 4px solid var(--teal);
+  padding: 14px 20px;
+  margin: 20px 0;
+  max-width: 740px;
+}
+.rule-callout .rc-label {
+  font-family: 'Fira Code', monospace;
+  font-size: 10px;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+  color: var(--teal);
+  margin-bottom: 6px;
+  display: block;
+}
+.rule-callout p { font-size: 14.5px; margin: 0; max-width: none; line-height: 1.68; }
+.rule-callout strong { color: var(--teal); }
+
+/* ══ TABLE ══ */
+.data-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 24px 0;
+  font-size: 14px;
+  max-width: 740px;
+}
+.data-table th {
+  background: var(--navy);
+  color: #fff;
+  padding: 11px 16px;
+  text-align: left;
+  font-family: 'Fira Code', monospace;
+  font-size: 10px;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  font-weight: 500;
+}
+.data-table td {
+  padding: 11px 16px;
+  border-bottom: 1px solid var(--border);
+  vertical-align: top;
+  line-height: 1.6;
+}
+.data-table tr:nth-child(even) td { background: var(--bg2); }
+.data-table tr:hover td { background: var(--amber-light); }
+.data-table .tag {
+  font-family: 'Fira Code', monospace;
+  font-size: 10px;
+  background: var(--amber);
+  color: #fff;
+  padding: 1px 6px;
+  letter-spacing: 1px;
+  display: inline-block;
+  margin-right: 4px;
+}
+.data-table .tag.green { background: var(--green); }
+.data-table .tag.red { background: var(--red); }
+.data-table .tag.teal { background: var(--teal); }
+
+/* ══ FLOW DIAGRAM ══ */
+.flow {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  margin: 24px 0;
+  max-width: 740px;
+}
+.flow-box {
+  background: var(--navy);
+  color: #fff;
+  padding: 10px 18px;
+  font-size: 13px;
+  font-weight: 600;
+  border-radius: 4px;
+  text-align: center;
+  line-height: 1.35;
+}
+.flow-box.amber { background: var(--amber); color: var(--ink); }
+.flow-box.green { background: var(--green); }
+.flow-box.red { background: var(--red); }
+.flow-box.teal { background: var(--teal); }
+.flow-arrow { color: var(--amber); font-size: 22px; font-weight: 700; }
+
+/* ══ LIFECYCLE ══ */
+.lifecycle {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 0;
+  margin: 28px 0;
+  max-width: 740px;
+  border: 1px solid var(--border);
+  overflow: hidden;
+}
+.lc-step {
+  padding: 18px 12px;
+  text-align: center;
+  border-right: 1px solid var(--border);
+}
+.lc-step:last-child { border-right: none; }
+.lc-step .lc-num {
+  font-family: 'Fira Code', monospace;
+  font-size: 10px;
+  letter-spacing: 2px;
+  color: var(--muted);
+  margin-bottom: 6px;
+  display: block;
+}
+.lc-step .lc-icon { font-size: 26px; display: block; margin-bottom: 6px; }
+.lc-step .lc-name {
+  font-family: 'Fraunces', serif;
+  font-weight: 700;
+  font-size: 13px;
+  color: var(--navy);
+  display: block;
+  margin-bottom: 4px;
+}
+.lc-step .lc-law {
+  font-family: 'Fira Code', monospace;
+  font-size: 10px;
+  color: var(--amber);
+  display: block;
+}
+.lc-step:nth-child(1) { background: #eef1f8; }
+.lc-step:nth-child(2) { background: var(--teal-light); }
+.lc-step:nth-child(3) { background: var(--purple-light); }
+.lc-step:nth-child(4) { background: var(--amber-light); }
+.lc-step:nth-child(5) { background: var(--green-light); }
+
+/* ══ PENALTY ITEMS ══ */
+.penalty-item {
+  background: var(--bg);
+  border: 1px solid var(--border);
+  padding: 16px 20px;
+  margin: 10px 0;
+  display: flex;
+  align-items: flex-start;
+  gap: 16px;
+  max-width: 740px;
+}
+.penalty-amount {
+  background: var(--red);
+  color: #fff;
+  padding: 6px 14px;
+  font-family: 'Fraunces', serif;
+  font-weight: 900;
+  font-size: 15px;
+  white-space: nowrap;
+  flex-shrink: 0;
+  align-self: flex-start;
+  margin-top: 2px;
+}
+.penalty-desc { font-size: 14.5px; line-height: 1.65; }
+
+/* ══ QUICK CHECK ══ */
+.quick-check {
+  background: var(--navy);
+  color: #fff;
+  padding: 28px 30px;
+  margin: 40px 0 0;
+  max-width: 740px;
+}
+.qc-title {
+  font-family: 'Fira Code', monospace;
+  font-size: 10px;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+  color: var(--amber-mid);
+  margin-bottom: 16px;
+  display: block;
+}
+.quick-check ol { list-style: none; padding: 0; counter-reset: qn; }
+.quick-check ol li {
+  counter-increment: qn;
+  padding: 9px 0 9px 34px;
+  position: relative;
+  font-size: 14.5px;
+  color: rgba(255,255,255,0.82);
+  border-bottom: 1px solid rgba(255,255,255,0.07);
+  max-width: none;
+  line-height: 1.65;
+}
+.quick-check ol li:last-child { border-bottom: none; }
+.quick-check ol li::before {
+  content: counter(qn);
+  position: absolute;
+  left: 0;
+  background: var(--amber);
+  color: var(--ink);
+  width: 22px;
+  height: 22px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 11px;
+  font-weight: 700;
+  top: 10px;
+}
+
+/* ══ CHECKLIST ══ */
+.checklist {
+  margin: 20px 0;
+  max-width: 740px;
+}
+.checklist-item {
+  display: flex;
+  gap: 12px;
+  align-items: flex-start;
+  padding: 10px 14px;
+  border-bottom: 1px solid var(--border);
+  font-size: 14.5px;
+  line-height: 1.65;
+}
+.checklist-item:nth-child(even) { background: var(--bg2); }
+.checklist-item .ci-box {
+  flex-shrink: 0;
+  width: 18px;
+  height: 18px;
+  border: 2px solid var(--green);
+  margin-top: 2px;
+  border-radius: 2px;
+}
+.checklist-item .ci-ref {
+  font-family: 'Fira Code', monospace;
+  font-size: 10px;
+  background: var(--teal);
+  color: #fff;
+  padding: 1px 6px;
+  margin-left: 6px;
+  letter-spacing: 1px;
+  white-space: nowrap;
+  flex-shrink: 0;
+  align-self: flex-start;
+  margin-top: 2px;
+}
+
+/* ══ BEFORE AFTER ══ */
+.ba-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+  margin: 22px 0;
+  max-width: 740px;
+}
+.ba-box { padding: 18px 20px; }
+.ba-box.before { background: var(--red-light); border-left: 4px solid var(--red); }
+.ba-box.after { background: var(--green-light); border-left: 4px solid var(--green); }
+.ba-label {
+  font-family: 'Fira Code', monospace;
+  font-size: 10px;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+  font-weight: 500;
+  margin-bottom: 10px;
+  display: block;
+}
+.ba-box.before .ba-label { color: var(--red); }
+.ba-box.after .ba-label { color: var(--green); }
+.ba-box p { font-size: 14px; margin: 0; max-width: none; line-height: 1.65; }
+
+/* ══ TAKEAWAYS ══ */
+.takeaways {
+  background: var(--navy);
+  padding: 80px 10vw;
+}
+.takeaways .sec-label, .think .sec-label {
+  font-family: 'Fira Code', monospace;
+  font-size: 11px;
+  letter-spacing: 4px;
+  text-transform: uppercase;
+  color: var(--amber);
+  margin-bottom: 20px;
+  display: block;
+}
+.takeaways h2 {
+  font-family: 'Fraunces', serif;
+  font-size: 38px;
+  font-weight: 900;
+  color: #fff;
+  margin-bottom: 40px;
+}
+.tk-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  gap: 18px;
+}
+.tk-card {
+  background: rgba(255,255,255,0.05);
+  border: 1px solid rgba(255,255,255,0.1);
+  padding: 22px;
+}
+.tk-num {
+  font-family: 'Fraunces', serif;
+  font-size: 44px;
+  font-weight: 900;
+  color: rgba(196,124,26,0.22);
+  line-height: 1;
+  margin-bottom: 8px;
+}
+.tk-card p { font-size: 14.5px; color: rgba(255,255,255,0.78); line-height: 1.68; margin: 0; }
+.tk-card p strong { color: var(--amber-mid); }
+
+/* ══ THINK SECTION ══ */
+.think {
+  background: var(--green);
+  padding: 72px 10vw;
+}
+.think h2 {
+  font-family: 'Fraunces', serif;
+  font-size: 34px;
+  font-weight: 900;
+  color: #fff;
+  margin-bottom: 36px;
+}
+.think-list { list-style: none; padding: 0; }
+.think-list li {
+  padding: 20px 20px 20px 64px;
+  position: relative;
+  border-bottom: 1px solid rgba(255,255,255,0.1);
+  font-size: 16px;
+  color: rgba(255,255,255,0.88);
+  line-height: 1.72;
+}
+.think-list li:last-child { border-bottom: none; }
+.think-list li .qn {
+  position: absolute;
+  left: 0;
+  top: 16px;
+  font-family: 'Fraunces', serif;
+  font-size: 32px;
+  font-weight: 900;
+  color: rgba(255,255,255,0.15);
+  width: 52px;
+  text-align: center;
+}
+
+/* ══ FOOTER ══ */
+footer {
+  background: #0d1321;
+  color: rgba(255,255,255,0.25);
+  text-align: center;
+  padding: 32px;
+  font-family: 'Fira Code', monospace;
+  font-size: 11px;
+  letter-spacing: 1px;
+  line-height: 2;
+}
+
+/* ══ BADGE ══ */
+.badge {
+  display: inline-block;
+  padding: 2px 10px;
+  font-family: 'Fira Code', monospace;
+  font-size: 10px;
+  font-weight: 500;
+  letter-spacing: 1px;
+  border-radius: 2px;
+  margin-right: 4px;
+  vertical-align: middle;
+}
+.badge-navy { background: var(--navy); color: #fff; }
+.badge-amber { background: var(--amber); color: #fff; }
+.badge-green { background: var(--green); color: #fff; }
+.badge-red { background: var(--red); color: #fff; }
+.badge-teal { background: var(--teal); color: #fff; }
+
+@media (max-width:640px) {
+  .hero, .big-picture, .toc, .chapter, .takeaways, .think { padding: 52px 20px; }
+  .ba-grid { grid-template-columns: 1fr; }
+  .case-study .cs-body { grid-template-columns: 1fr; }
+  .lifecycle { grid-template-columns: repeat(2, 1fr); }
+  .hero h1 { font-size: 34px; }
+  .rules-banner { padding: 32px 20px; }
+}
+</style>
+</head>
+<body>
+
+<!-- ══ HERO ══ -->
+<section class="hero">
+  <div class="hero-eyebrow">// Complete Student Handguide · India · August 2023 + November 2025</div>
+  <h1>DPDP Act 2023<br><span>Read with</span><br>DPDP Rules 2025
+    <span class="rules-tag">// Digital Personal Data Protection — Integrated Edition</span>
+  </h1>
+  <p class="hero-sub">India's landmark privacy law and its implementing rules — both decoded, integrated, and explained in plain English with case studies, checklists, and knowledge checks.</p>
+  <div class="hero-rule"></div>
+  <div class="hero-pills">
+    <div class="pill gold">Act No. 22 of 2023</div>
+    <div class="pill teal">Rules notified Nov 2025</div>
+    <div class="pill">44 Sections + 23 Rules</div>
+    <div class="pill">7 Schedules</div>
+    <div class="pill">₹250 Cr Max Penalty</div>
+    <div class="pill">12 Chapters</div>
+  </div>
+</section>
+
+<!-- ══ BIG PICTURE ══ -->
+<section class="big-picture">
+  <div class="bp-label">§ Big Picture — Start Here</div>
+  <h2>What is this law, and why does it exist?</h2>
+  <p>Every time you install an app, book a cab, visit a hospital, or swipe a loyalty card — your personal data is collected. For decades, companies in India could do almost anything with that data. <strong>The DPDPA 2023 changes that permanently.</strong></p>
+  <p>Signed on <strong>11 August 2023</strong>, this is India's first comprehensive digital privacy law. Its core idea: <strong>your personal data belongs to you</strong> — not to the companies that collect it. Companies must ask, explain why they need it, protect it, and delete it when done — or face fines of up to <strong>₹250 crore</strong>.</p>
+  <p>The <strong>DPDP Rules, 2025</strong> (notified 13 November 2025) are the engine under the hood. The Act sets the principles; the Rules tell you exactly how they work in practice — what a consent notice must contain, how to verify a parent's identity for children's data, what security measures are mandatory, and how long companies can keep your data.</p>
+  <p>This Handguide integrates <strong>both documents</strong> — reading the Act with the Rules at every step — so you never have to cross-reference two legal documents again.</p>
+</section>
+
+<!-- ══ RULES BANNER ══ -->
+<div class="rules-banner">
+  <div class="rb-icon">📋</div>
+  <div class="rb-body">
+    <span class="rb-label">// What the Rules Add</span>
+    <h3>Act vs. Rules — How They Work Together</h3>
+    <p>The Act is the <em>what</em>: consent is required; children need parental consent; breaches must be reported. The Rules are the <em>how</em>: exactly what a notice must say; how to verify a parent; the 72-hour Board notification timeline; the 3-year data retention trigger for large platforms. Wherever you see a <span class="badge badge-teal">RULE</span> tag in this guide, the Rules are adding critical operational detail to the Act's principles.</p>
+  </div>
+</div>
+
+<!-- ══ TABLE OF CONTENTS ══ -->
+<section class="toc">
+  <div class="wrap">
+    <h2>Navigate This Handguide</h2>
+    <div class="toc-grid">
+      <a class="toc-link" href="#ch1"><span class="toc-n">1</span>Glossary — Who's Who in Plain English</a>
+      <a class="toc-link" href="#ch2"><span class="toc-n">2</span>Data Lifecycle — Collection to Deletion</a>
+      <a class="toc-link" href="#ch3"><span class="toc-n">3</span>Consent — Your Permission, Your Power</a>
+      <a class="toc-link" href="#ch4"><span class="toc-n">4</span>Legitimate Uses — When No Consent Is Needed</a>
+      <a class="toc-link" href="#ch5"><span class="toc-n">5</span>Children's Data — The Strictest Rules</a>
+      <a class="toc-link" href="#ch6"><span class="toc-n">6</span>Data Breach — When Things Go Wrong</a>
+      <a class="toc-link" href="#ch7"><span class="toc-n">7</span>Your Rights as a Data Principal</a>
+      <a class="toc-link" href="#ch8"><span class="toc-n">8</span>Significant Data Fiduciaries</a>
+      <a class="toc-link" href="#ch9"><span class="toc-n">9</span>The Board, Appeals & Penalties</a>
+      <a class="toc-link" href="#ch10"><span class="toc-n">10</span>Exemptions — When the Law Steps Back</a>
+      <a class="toc-link" href="#ch11"><span class="toc-n">11</span>Old IT Act vs New DPDP Rules</a>
+      <a class="toc-link" href="#ch12"><span class="toc-n">12</span>Compliance Checklists</a>
+    </div>
+  </div>
+</section>
+
+<!-- ══ CHAPTER 1 ══ -->
+<section class="chapter" id="ch1">
+  <div class="wrap">
+    <span class="ch-label">Chapter 01 · Glossary</span>
+    <h2>Who's Who — Legal Terms in Plain English</h2>
+    <p class="chapter-intro">Laws are written in their own language. Before you can understand what the DPDPA requires, you need the vocabulary. These terms appear on almost every page of both the Act and the Rules — master them and everything else unlocks.</p>
+
+    <h3>The Key Players</h3>
+
+    <div class="term-box">
+      <span class="t-name">Data Principal <span class="t-code">YOU</span></span>
+      <div class="t-def">The individual whose personal data is being collected and used. You are the "principal" — the main stakeholder. If the data is about you, you're the Data Principal. Children's parents or lawful guardians also count as Data Principals on the child's behalf.</div>
+      <span class="t-rule">Section 2(j)</span>
+    </div>
+
+    <div class="term-box">
+      <span class="t-name">Data Fiduciary <span class="t-code">THE COMPANY</span></span>
+      <div class="t-def">Any person or organisation that <strong>decides WHY and HOW your data is used</strong>. "Fiduciary" means someone who holds something in trust. A bank, hospital, e-commerce platform, or government department — all can be Data Fiduciaries. They bear most of the obligations under this law.</div>
+      <span class="t-rule">Section 2(i)</span>
+    </div>
+
+    <div class="term-box">
+      <span class="t-name">Data Processor <span class="t-code">THE CONTRACTOR</span></span>
+      <div class="t-def">A third party that <strong>processes data on behalf of the Data Fiduciary</strong> — but doesn't decide what to do with it. Like a printing company printing bank statements: they handle the data, the bank decides everything. The Fiduciary remains accountable for everything the Processor does.</div>
+      <span class="t-rule">Section 2(k) · Section 8(1)</span>
+    </div>
+
+    <div class="term-box">
+      <span class="t-name">Consent Manager <span class="t-code">YOUR CONTROL PANEL</span></span>
+      <div class="t-def">A brand-new intermediary type created by this law. A registered platform that acts as a <strong>single dashboard</strong> where you can give, review, manage, and withdraw your consent across multiple companies — all in one place. Must be a company incorporated in India with net worth ≥ ₹2 Crore and independently certified for data standards.</div>
+      <span class="t-rule">Section 2(g) · Section 6(7)-(9) · Rule 4 · First Schedule</span>
+    </div>
+
+    <div class="term-box">
+      <span class="t-name">Significant Data Fiduciary <span class="t-code">BIG PLAYERS</span></span>
+      <div class="t-def">Large companies notified by the Central Government because they handle massive volumes of sensitive data or pose national-level risks. They face <strong>extra obligations</strong>: a Data Protection Officer, annual audits, impact assessments, and algorithmic accountability reviews.</div>
+      <span class="t-rule">Section 2(z) · Section 10 · Rule 13</span>
+    </div>
+
+    <div class="term-box">
+      <span class="t-name">Data Protection Board of India <span class="t-code">THE REGULATOR</span></span>
+      <div class="t-def">India's new <strong>data privacy watchdog</strong> — a statutory body that investigates complaints, conducts inquiries, and levies penalties. Functions entirely as a digital office. Penalised companies can be appealed to TDSAT within 60 days.</div>
+      <span class="t-rule">Section 18 · Rules 17-20</span>
+    </div>
+
+    <h3>Core Concepts</h3>
+
+    <div class="term-box">
+      <span class="t-name">Personal Data <span class="t-code">WHAT'S PROTECTED</span></span>
+      <div class="t-def">Any data about an individual <strong>who can be identified</strong> from that data. Name, phone, email, location, biometric, face in a photo, financial records — if it can point to a specific person, it's personal data.</div>
+      <span class="t-rule">Section 2(t)</span>
+    </div>
+
+    <div class="term-box">
+      <span class="t-name">Processing <span class="t-code">EVERYTHING DONE WITH DATA</span></span>
+      <div class="t-def">Any operation on personal data: collection, recording, storage, use, sharing, disclosure, erasure — and everything in between. If data is being touched in any way, it's "processing" and the law applies.</div>
+      <span class="t-rule">Section 2(x)</span>
+    </div>
+
+    <div class="term-box">
+      <span class="t-name">Personal Data Breach <span class="t-code">WHEN THINGS GO WRONG</span></span>
+      <div class="t-def">Any <strong>unauthorised access, disclosure, use, alteration, destruction, or loss</strong> of personal data. A hacker breaking in, an employee emailing a customer list to a competitor, data accidentally deleted — all qualify.</div>
+      <span class="t-rule">Section 2(u) · Rule 7</span>
+    </div>
+
+    <div class="term-box">
+      <span class="t-name">Specified Purpose <span class="t-code">THE REASON GIVEN</span></span>
+      <div class="t-def">The exact purpose the company told you about in its notice before collecting your data. Data can <strong>only</strong> be used for this stated purpose — not others discovered later.</div>
+      <span class="t-rule">Section 2(za)</span>
+    </div>
+
+    <div class="analogy">
+      <div class="analogy-icon">🏦</div>
+      <div class="analogy-body">
+        <span class="a-label">Think of it like this</span>
+        <p>You (Data Principal) deposit money at HDFC Bank (Data Fiduciary). HDFC hires a cash-in-transit company (Data Processor) to move money between branches. A Consent Manager is like a financial advisor app that manages all your banking authorisations in one dashboard. The RBI (Data Protection Board) watches over everyone. And if HDFC says your money is for savings but uses it for speculation — that's a breach of "specified purpose."</p>
+      </div>
+    </div>
+
+    <div class="quick-check">
+      <span class="qc-title">✓ Quick Check — Chapter 1</span>
+      <ol>
+        <li>You use Ola Cabs. Ola uses Google Maps API for navigation. Who is the Data Principal, Data Fiduciary, and Data Processor in this scenario?</li>
+        <li>A company's cloud server is left publicly accessible for 3 hours, exposing 50 lakh customer records. Does this qualify as a "personal data breach" under Section 2(u)?</li>
+        <li>What is the minimum net worth required for a company to register as a Consent Manager? Which Schedule specifies this?</li>
+      </ol>
+    </div>
+  </div>
+</section>
+
+<!-- ══ CHAPTER 2 ══ -->
+<section class="chapter" id="ch2">
+  <div class="wrap">
+    <span class="ch-label">Chapter 02 · Data Lifecycle</span>
+    <h2>The Data Lifecycle — Collection to Deletion</h2>
+    <p class="chapter-intro">The DPDP Act and Rules together govern every stage of your data's journey. Think of data like a package travelling through a courier network — collected, processed, stored, sometimes forwarded, and eventually destroyed. The law has specific requirements at each stage.</p>
+
+    <div class="lifecycle">
+      <div class="lc-step">
+        <span class="lc-num">01</span>
+        <span class="lc-icon">📥</span>
+        <span class="lc-name">Collection</span>
+        <span class="lc-law">S.3 + S.5 + Rule 3</span>
+      </div>
+      <div class="lc-step">
+        <span class="lc-num">02</span>
+        <span class="lc-icon">⚙️</span>
+        <span class="lc-name">Processing</span>
+        <span class="lc-law">S.4 + S.7 + Rule 6</span>
+      </div>
+      <div class="lc-step">
+        <span class="lc-num">03</span>
+        <span class="lc-icon">🗄️</span>
+        <span class="lc-name">Storage</span>
+        <span class="lc-law">S.8(3)(5) + Rule 6</span>
+      </div>
+      <div class="lc-step">
+        <span class="lc-num">04</span>
+        <span class="lc-icon">📤</span>
+        <span class="lc-name">Transfer</span>
+        <span class="lc-law">S.8(2) + S.16 + Rule 15</span>
+      </div>
+      <div class="lc-step">
+        <span class="lc-num">05</span>
+        <span class="lc-icon">🗑️</span>
+        <span class="lc-name">Deletion</span>
+        <span class="lc-law">S.8(7) + Rule 8</span>
+      </div>
+    </div>
+
+    <h3>Stage 1 — Collection <span class="badge badge-navy">Section 3 + 5</span> <span class="badge badge-teal">Rule 3</span></h3>
+    <p>The law applies broadly. It covers data collected digitally in India, offline data later digitised, and data collected by foreign companies to serve Indian users.</p>
+
+    <div class="ba-grid">
+      <div class="ba-box before">
+        <span class="ba-label">✗ Not Covered</span>
+        <p>Priya keeps a personal journal app with her thoughts. She processes her own data for purely personal use — the DPDPA does not govern this.</p>
+      </div>
+      <div class="ba-box after">
+        <span class="ba-label">✓ Covered</span>
+        <p>A wellness startup collects Priya's health data through their app. Even a US-based company doing this for Indian users must comply with the DPDPA.</p>
+      </div>
+    </div>
+
+    <div class="rule-callout">
+      <span class="rc-label">📋 Rule 3 Adds — What a Notice Must Contain</span>
+      <p>Before collecting data, the notice must: (a) be understandable independently — no "see our Privacy Policy" redirects; (b) list <strong>each item of data collected</strong> and the <strong>specific purpose</strong> for each; (c) provide a direct link or method to withdraw consent, exercise rights, and file a complaint with the Board.</p>
+    </div>
+
+    <h3>Stage 2 — Processing <span class="badge badge-navy">Section 4 + 7</span> <span class="badge badge-teal">Rule 6</span></h3>
+    <p>Two things must be true for lawful processing: the purpose must be lawful, and the basis must be either your consent or a Section 7 legitimate use. And data collected must be <strong>minimum necessary</strong> — consent for X is not consent for Y and Z.</p>
+
+    <div class="rule-callout">
+      <span class="rc-label">📋 Rule 6 — Mandatory Security Safeguards During Processing</span>
+      <p>Every Data Fiduciary must implement: <strong>encryption, obfuscation or masking</strong> of data; <strong>access controls</strong> on computer systems; <strong>monitoring logs</strong> to detect unauthorised access; <strong>data backups</strong> for continuity; <strong>log retention</strong> for at least 1 year; <strong>security clauses</strong> in all Data Processor contracts; and appropriate <strong>technical and organisational measures</strong>. These are floors, not ceilings.</p>
+    </div>
+
+    <h3>Stage 3 — Storage <span class="badge badge-navy">Section 8(3)(5)</span> <span class="badge badge-teal">Rule 6 + Rule 8</span></h3>
+    <p>Three key obligations: accuracy (data used for decisions must be complete and correct), security (Rule 6 safeguards), and retention limits — data cannot be stored forever.</p>
+
+    <table class="data-table">
+      <thead><tr><th>Type of Company</th><th>Condition</th><th>Retention Period</th><th>Reference</th></tr></thead>
+      <tbody>
+        <tr><td>E-commerce (2 crore+ users)</td><td>Data Principal inactive — no login, no rights exercise</td><td><strong>Erase after 3 years</strong></td><td>Third Schedule, Item 1</td></tr>
+        <tr><td>Online Gaming (50 lakh+ users)</td><td>Data Principal inactive</td><td><strong>Erase after 3 years</strong></td><td>Third Schedule, Item 2</td></tr>
+        <tr><td>Social Media (2 crore+ users)</td><td>Data Principal inactive</td><td><strong>Erase after 3 years</strong></td><td>Third Schedule, Item 3</td></tr>
+        <tr><td><strong>All companies</strong></td><td>After purpose is served (e.g., order delivered)</td><td><strong>Retain logs minimum 1 year</strong> then erase</td><td>Rule 8(3)</td></tr>
+      </tbody>
+    </table>
+
+    <div class="alert">
+      <span class="al-label">⚠ 48-Hour Warning Rule</span>
+      <p>At least 48 hours before erasing an inactive user's data, the company must warn the user — giving them a chance to log in and prevent deletion if they still want the service. <strong>(Rule 8(2))</strong></p>
+    </div>
+
+    <h3>Stage 4 — Transfer <span class="badge badge-navy">Section 8(2) + 16</span> <span class="badge badge-teal">Rule 15</span></h3>
+    <p>A Data Fiduciary can only share data with a Data Processor under a <strong>valid contract</strong>. Cross-border transfers are allowed but the Government can restrict transfers to specific countries. Significant Data Fiduciaries may be required to keep certain data within India entirely.</p>
+
+    <h3>Stage 5 — Deletion <span class="badge badge-navy">Section 8(7) + 12(3)</span> <span class="badge badge-teal">Rule 8</span></h3>
+    <p>Data must be erased when (a) the specified purpose is served, or (b) consent is withdrawn — whichever is earlier. The company must also instruct all its Data Processors to erase the same data. You have a separate right to request erasure under Section 12(3).</p>
+
+    <div class="analogy">
+      <div class="analogy-icon">🍱</div>
+      <div class="analogy-body">
+        <span class="a-label">Think of it like this</span>
+        <p>Storing data too long is like a restaurant keeping your leftover food for 5 years — it serves no purpose and becomes a liability. The law says: once the meal (purpose) is done, discard the leftovers (data). And at the very minimum, keep the receipt (logs) for at least a year.</p>
+      </div>
+    </div>
+
+    <div class="quick-check">
+      <span class="qc-title">✓ Quick Check — Chapter 2</span>
+      <ol>
+        <li>A social media platform with 3 crore Indian users notices a user hasn't logged in for 4 years. What must it do, and what must it do 48 hours before acting?</li>
+        <li>A US-based SaaS company sells subscriptions to Indian businesses. Does the DPDPA apply to them even though they have no office in India?</li>
+        <li>Name three mandatory security safeguards under Rule 6 that every Data Fiduciary must implement.</li>
+      </ol>
+    </div>
+  </div>
+</section>
+
+<!-- ══ CHAPTER 3 ══ -->
+<section class="chapter" id="ch3">
+  <div class="wrap">
+    <span class="ch-label">Chapter 03 · Consent</span>
+    <h2>Consent — Your Permission, Your Power</h2>
+    <p class="chapter-intro">Sections 4, 5, and 6 (with Rule 3) form the heart of the Act. Consent is the primary legal basis for processing your data — but not just any "I agree" qualifies. The DPDPA is remarkably specific about what valid consent looks like.</p>
+
+    <h3>Section 5 + Rule 3 — The Notice: You Must Be Told Before Being Asked</h3>
+    <p>Before any consent request, the company must provide a notice. Rule 3 specifies exactly what that notice must contain — it must stand alone (no cross-referencing 8,000-word policies), and must include:</p>
+    <ul>
+      <li>An <strong>itemised description</strong> of each piece of personal data being collected</li>
+      <li>The <strong>specific purpose</strong> for each item — and a description of goods/services enabled by it</li>
+      <li>A <strong>direct link</strong> to withdraw consent, exercise rights, and file a Board complaint</li>
+      <li>Available in <strong>English or any of the 22 Eighth Schedule languages</strong> of the Constitution</li>
+    </ul>
+
+    <div class="ba-grid">
+      <div class="ba-box before">
+        <span class="ba-label">✗ Invalid Notice (Old Way)</span>
+        <p>"By continuing you agree to our Privacy Policy." — A link to 8,000 words of legal text in English only, with a pre-ticked checkbox.</p>
+      </div>
+      <div class="ba-box after">
+        <span class="ba-label">✓ Valid Notice (DPDP Way)</span>
+        <p>"We collect your name, phone, and address to deliver your order. Withdraw consent anytime via Settings → Privacy. File a complaint at dpboard.gov.in."</p>
+      </div>
+    </div>
+
+    <h3>Section 6 — The 5 Pillars of Valid Consent</h3>
+
+    <table class="data-table">
+      <thead><tr><th>Pillar</th><th>What It Means</th><th>What Violates It</th></tr></thead>
+      <tbody>
+        <tr><td><strong>Free</strong></td><td>Not given under pressure or as a condition for the core service</td><td>"You can't use our app unless you consent to targeted ads"</td></tr>
+        <tr><td><strong>Specific</strong></td><td>Given for one particular purpose — no blanket "everything"</td><td>One checkbox for "marketing, research, analytics, and all business uses"</td></tr>
+        <tr><td><strong>Informed</strong></td><td>You know exactly what data and why</td><td>Vague: "We may use your data for our business purposes"</td></tr>
+        <tr><td><strong>Unconditional</strong></td><td>No coercion — consent for unnecessary data cannot be a service condition</td><td>Insurance app demands phone contacts to sell you a policy</td></tr>
+        <tr><td><strong>Unambiguous</strong></td><td>Clear, active affirmation — no pre-ticked boxes</td><td>Pre-checked: "I agree to receive promotional emails"</td></tr>
+      </tbody>
+    </table>
+
+    <h3>Withdrawing Consent — Section 6(4)-(6)</h3>
+    <p>You can withdraw consent <strong>at any time</strong>. The law requires withdrawal to be <strong>as easy as giving it</strong>. If you consented via one tap, you must be able to withdraw via one tap.</p>
+    <ul>
+      <li>After withdrawal: the company must stop processing your data within a reasonable time</li>
+      <li>Processing already done before withdrawal remains lawful — you can't undo the past</li>
+      <li>If you already placed an order, the company can still complete delivery even after withdrawal</li>
+      <li>The company must also direct all its Data Processors to stop processing your data</li>
+    </ul>
+
+    <h3>Consent Manager — Section 6(7)-(9) + Rule 4 + First Schedule</h3>
+    <p>A Consent Manager lets you manage all your data permissions across many companies in one place — like a universal privacy settings panel for all your apps.</p>
+
+    <table class="data-table">
+      <thead><tr><th>Registration Requirement</th><th>Detail</th><th>Reference</th></tr></thead>
+      <tbody>
+        <tr><td>Incorporation</td><td>Must be a company incorporated in India</td><td>First Schedule, Part A, Item 1</td></tr>
+        <tr><td>Net Worth</td><td>Minimum ₹2 Crore</td><td>First Schedule, Part A, Item 4</td></tr>
+        <tr><td>Independent Certification</td><td>Platform must be certified for data protection standards</td><td>First Schedule, Part A, Item 9</td></tr>
+        <tr><td>No Conflict of Interest</td><td>Cannot hold financial interests in Data Fiduciaries it serves</td><td>First Schedule, Part B, Items 9-10</td></tr>
+        <tr><td>Record Keeping</td><td>Must maintain consent records for at least 7 years</td><td>First Schedule, Part B, Item 4(c)</td></tr>
+        <tr><td>Control Transfer</td><td>Cannot be sold/merged without Board approval</td><td>First Schedule, Part B, Item 13</td></tr>
+      </tbody>
+    </table>
+
+    <div class="case-study">
+      <div class="cs-header">📋 Case Study — Consent</div>
+      <div class="cs-body">
+        <div class="cs-col">
+          <span class="cs-tag">🛒 E-Commerce App (e.g., Myntra)</span>
+          <p>When you sign up, Myntra must show a notice listing: your name, email, address (what), and two separate consent boxes — (i) to process orders, and (ii) to send promotional emails. You cannot be forced to accept (ii) just to buy clothes. If you later withdraw consent to promotions, Myntra must stop them — but completes orders you already placed and paid for.</p>
+        </div>
+        <div class="cs-col">
+          <span class="cs-tag">🏥 Hospital / Healthcare Provider</span>
+          <p>On admission, the hospital must get your specific consent to (i) treat you, and (ii) share your data with your insurance company. These must be separate consents. Without consent to (ii), your data cannot go to the insurer. If you withdraw, the hospital must stop sharing — but can still complete your treatment course already begun.</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="quick-check">
+      <span class="qc-title">✓ Quick Check — Chapter 3</span>
+      <ol>
+        <li>A company pre-ticks a box saying "I agree to share my data with partners." Is this valid consent under Section 6? Which pillar does it violate?</li>
+        <li>After you withdraw consent from a food delivery app, can they still deliver an order you placed and paid for before withdrawing?</li>
+        <li>Under Rule 3, can a company's consent notice simply say "See our Privacy Policy for details"? What must it say instead?</li>
+      </ol>
+    </div>
+  </div>
+</section>
+
+<!-- ══ CHAPTER 4 ══ -->
+<section class="chapter" id="ch4">
+  <div class="wrap">
+    <span class="ch-label">Chapter 04 · Legitimate Uses</span>
+    <h2>Legitimate Uses — When No Consent Is Needed</h2>
+    <p class="chapter-intro">Section 7 is the consent bypass — a carefully defined list of situations where companies can process your data without asking for consent first. These are not loopholes; they reflect genuine practical realities. But even here, only the minimum necessary data can be used.</p>
+
+    <h3>Section 7 — The Eight Legitimate Uses</h3>
+
+    <table class="data-table">
+      <thead><tr><th>Legitimate Use</th><th>Plain English</th><th>Example</th></tr></thead>
+      <tbody>
+        <tr><td><span class="tag">7(a)</span> Voluntary Data</td><td>You gave your data voluntarily and didn't object to its use for that purpose</td><td>You give your phone number to a pharmacy for a payment receipt — they can use it for that receipt</td></tr>
+        <tr><td><span class="tag">7(b)</span> State Services</td><td>Government processing data to deliver benefits, subsidies, certificates, licences</td><td>Government using your Aadhaar data to deliver maternity benefit</td></tr>
+        <tr><td><span class="tag">7(c)</span> State Function</td><td>Governmental legal functions, sovereignty, national security</td><td>Police database for criminal investigations</td></tr>
+        <tr><td><span class="tag">7(d)</span> Legal Obligation</td><td>A law requires disclosure to the government</td><td>Bank reporting suspicious transactions to FIU under PMLA</td></tr>
+        <tr><td><span class="tag">7(e)</span> Court Order</td><td>Compliance with a court, tribunal, or judicial order</td><td>Company handing over records per court subpoena</td></tr>
+        <tr><td><span class="tag">7(f)</span> Medical Emergency</td><td>Immediate threat to the life or health of the person or another individual</td><td>Hospital treating an unconscious accident victim</td></tr>
+        <tr><td><span class="tag">7(g)</span> Public Health</td><td>Epidemic, disease outbreak, or public health threat</td><td>Contact tracing during a pandemic</td></tr>
+        <tr><td><span class="tag">7(h)</span> Disaster</td><td>Natural disaster or public order breakdown</td><td>Authorities using data to locate missing persons after floods</td></tr>
+        <tr><td><span class="tag">7(i)</span> Employment</td><td>Employer protecting against corporate espionage or processing for services employee requested</td><td>Company monitoring emails of an employee suspected of leaking trade secrets</td></tr>
+      </tbody>
+    </table>
+
+    <div class="alert">
+      <span class="al-label">⚠ Data Minimisation Always Applies</span>
+      <p>Even under legitimate uses, you can only collect the minimum data necessary for that specific purpose. Legitimate use for (a) does not give you access to process under (b). Each use is distinct and strictly scoped.</p>
+    </div>
+
+    <div class="analogy">
+      <div class="analogy-icon">🚑</div>
+      <div class="analogy-body">
+        <span class="a-label">Think of it like this</span>
+        <p>Legitimate uses are like emergency keys — they exist for genuine necessity, not convenience. A landlord has an emergency key to your flat for fire or flood — not to borrow your things when you're away. Similarly, a hospital can use your data in a medical emergency without your consent — but not to run a wellness marketing campaign.</p>
+      </div>
+    </div>
+
+    <div class="quick-check">
+      <span class="qc-title">✓ Quick Check — Chapter 4</span>
+      <ol>
+        <li>A real estate broker you messaged shares your contact data with 10 partner brokers without asking you. Does Section 7(a) cover this?</li>
+        <li>During a flood, the State government uses voter ID data to locate missing persons. Which Section 7 ground applies?</li>
+        <li>Can a company use the "employment" ground (7(i)) to monitor all employee communications at all times, without specific suspicion?</li>
+      </ol>
+    </div>
+  </div>
+</section>
+
+<!-- ══ CHAPTER 5 ══ -->
+<section class="chapter" id="ch5">
+  <div class="wrap">
+    <span class="ch-label">Chapter 05 · Children's Data</span>
+    <h2>Children's Data — The Strictest Rules</h2>
+    <p class="chapter-intro">Section 9 (with Rules 10, 11, 12 and the Fourth Schedule) is the most protective chapter in the entire law. A child is anyone under 18. The law treats children as a special category because they may not fully understand the consequences of sharing data — so the law protects them even if they think they don't need it.</p>
+
+    <h3>The Three Absolute Bans (Section 9)</h3>
+    <ul>
+      <li><strong>No tracking or behavioural monitoring of children</strong> — ever, for any reason</li>
+      <li><strong>No targeted advertising directed at children</strong> — no exceptions</li>
+      <li><strong>No processing likely to harm a child's well-being</strong> — broad and deliberately undefined to catch new harms</li>
+    </ul>
+
+    <div class="alert">
+      <span class="al-label">⚠ Verifiable Parental Consent Is Mandatory</span>
+      <p>Before processing any data of a child, the company must obtain <strong>verifiable</strong> consent from the parent — not just a checkbox, not the child typing "I'm 18." The word "verifiable" is key, and Rule 10 explains exactly what it means.</p>
+    </div>
+
+    <h3>Rule 10 — What "Verifiable" Actually Means</h3>
+    <p>The parent must be verified as an actual, identifiable adult. The company checks this by reference to:</p>
+    <ul>
+      <li>Reliable identity and age details the company already holds about the parent (e.g., their existing account), OR</li>
+      <li>Identity details voluntarily provided by the parent (government-issued ID, Aadhaar), OR</li>
+      <li>A virtual token issued by an authorised entity (e.g., via a Digital Locker / DigiLocker service)</li>
+    </ul>
+
+    <div class="example">
+      <span class="ex-label">🌍 Four Real Scenarios (From Rule 10 Illustration)</span>
+      <p><strong>Case 1:</strong> Child says "I am a child, my parent is registered on this platform." Platform checks its own records for parent's age — if adult, confirmed. ✓</p>
+      <p><strong>Case 2:</strong> Child says parent is not a platform user. Platform must verify parent via external ID or DigiLocker token. ✓</p>
+      <p><strong>Case 3:</strong> Parent opens the child's account directly, says "I'm registered here." Platform checks its own records. ✓</p>
+      <p><strong>Case 4:</strong> Parent opens account for child but isn't registered on platform. External identity verification required. ✓</p>
+    </div>
+
+    <h3>Rule 12 + Fourth Schedule — When Parental Consent Is NOT Required</h3>
+    <p>The law is practical. Certain entities get exemptions from the parental consent requirement:</p>
+
+    <table class="data-table">
+      <thead><tr><th>Exempt Entity / Purpose</th><th>Condition (Must Be Strictly Met)</th></tr></thead>
+      <tbody>
+        <tr><td><strong>Hospitals & Healthcare Professionals</strong></td><td>Only for providing health services to the child</td></tr>
+        <tr><td><strong>Educational Institutions</strong></td><td>Only for educational activities or safety of enrolled children</td></tr>
+        <tr><td><strong>School Transport Providers</strong></td><td>Only for tracking child's location during travel to/from school</td></tr>
+        <tr><td><strong>Crèches & Day Care</strong></td><td>Only for safety monitoring of children in care</td></tr>
+        <tr><td><strong>Email Account Creation</strong></td><td>Only for creating an email account for communication purposes</td></tr>
+        <tr><td><strong>Real-Time Location Tracking</strong></td><td>Only for safety/protection of the child (Part B, Item 4)</td></tr>
+        <tr><td><strong>Age Verification</strong></td><td>Only to confirm user is not a child or to verify parent consent</td></tr>
+      </tbody>
+    </table>
+
+    <div class="case-study">
+      <div class="cs-header">📋 Case Study — Children's Data</div>
+      <div class="cs-body">
+        <div class="cs-col">
+          <span class="cs-tag">🎮 Gaming App (e.g., Online Chess for Kids)</span>
+          <p>A 14-year-old wants to join. The app cannot let her self-declare age as 18. The app must get the parent to verify their identity (via existing account or DigiLocker). The app cannot then use the child's gameplay patterns to show targeted toy ads. Exception: if the app uses location to confirm the child is at home (safety), parental consent may not be needed.</p>
+        </div>
+        <div class="cs-col">
+          <span class="cs-tag">🏫 School Hospital</span>
+          <p>A school clinic can collect a student's health data for treatment without a fresh parental consent form each time — the educational institution exemption covers it. However, if the school wants to share that child's health data with a pharmaceutical company for a research study, that is outside the exemption and requires fresh parental consent.</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="analogy">
+      <div class="analogy-icon">🛡️</div>
+      <div class="analogy-body">
+        <span class="a-label">Think of it like this</span>
+        <p>Children's data protection is like a child-proof cap on medicine bottles. The mechanism is deliberately harder to bypass — not to inconvenience adults, but because the stakes of getting it wrong are infinitely higher when children are involved. The key must be turned twice — and only an adult can turn it.</p>
+      </div>
+    </div>
+
+    <div class="quick-check">
+      <span class="qc-title">✓ Quick Check — Chapter 5</span>
+      <ol>
+        <li>A social media app accepts a user's self-declaration of being 18+ as sufficient age verification. Is this compliant with Rule 10?</li>
+        <li>Can an educational app track a student's study habits and learning behaviour, then sell that data to EdTech advertisers? Which provision prohibits this?</li>
+        <li>A hospital emergency department admits an unconscious 15-year-old. Can they process her medical data without parental consent? Which Fourth Schedule item applies?</li>
+      </ol>
+    </div>
+  </div>
+</section>
+
+<!-- ══ CHAPTER 6 ══ -->
+<section class="chapter" id="ch6">
+  <div class="wrap">
+    <span class="ch-label">Chapter 06 · Data Breach</span>
+    <h2>Data Breach — When Things Go Wrong</h2>
+    <p class="chapter-intro">Section 8(6) and Rule 7 together create India's first mandatory breach notification framework. The law doesn't just require you to prevent breaches — it requires you to admit when one happens, and to do so fast.</p>
+
+    <h3>What Must Happen, and When</h3>
+
+    <div class="flow">
+      <div class="flow-box">Breach Detected</div>
+      <div class="flow-arrow">→</div>
+      <div class="flow-box amber">Notify Users<br><small style="font-weight:400">Immediately</small></div>
+      <div class="flow-arrow">+</div>
+      <div class="flow-box amber">Notify Board<br><small style="font-weight:400">Immediately (initial)</small></div>
+      <div class="flow-arrow">→</div>
+      <div class="flow-box green">Detailed Board Report<br><small style="font-weight:400">Within 72 Hours</small></div>
+    </div>
+
+    <table class="data-table">
+      <thead><tr><th>Timeline</th><th>Who Gets Notified</th><th>What Must Be Shared</th></tr></thead>
+      <tbody>
+        <tr>
+          <td><strong style="color:var(--red)">Immediately</strong></td>
+          <td>Each affected user</td>
+          <td>Nature of breach, likely consequences to them, safety measures they can take, company contact details</td>
+        </tr>
+        <tr>
+          <td><strong style="color:var(--red)">Immediately</strong></td>
+          <td>Data Protection Board</td>
+          <td>Initial description: nature, extent, timing, location, likely impact</td>
+        </tr>
+        <tr>
+          <td><strong style="color:var(--amber)">Within 72 Hours</strong></td>
+          <td>Data Protection Board</td>
+          <td>Updated detailed report: root cause analysis, mitigation steps taken, findings on who caused the breach, remedial measures, and report on user notifications already given</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <div class="rule-callout">
+      <span class="rc-label">📋 Rule 7 — User Notification Must Include</span>
+      <p>(a) Description of the breach — its nature, extent and timing; (b) Consequences likely to arise for the user; (c) Measures implemented or being implemented to mitigate risk; (d) Safety measures the user can take to protect themselves; (e) Business contact information of a designated company person to answer user questions.</p>
+    </div>
+
+    <div class="alert">
+      <span class="al-label">⚠ The Penalty for Hiding a Breach</span>
+      <p>Failing to notify users or the Board of a data breach can attract a penalty of up to <strong>₹200 Crore</strong>. The law treats concealing a breach almost as seriously as causing one. There is no "wait and see" option.</p>
+    </div>
+
+    <div class="case-study">
+      <div class="cs-header">📋 Case Study — Breach Notification</div>
+      <div class="cs-body">
+        <div class="cs-col">
+          <span class="cs-tag">🛒 E-Commerce Platform</span>
+          <p>A major platform's database is hacked — 50 lakh users' addresses and payment details are exposed. The platform must: (1) Immediately notify each user by app/email about what leaked and what to do; (2) Immediately notify the Board with initial details; (3) Within 72 hours, send the Board a full incident report — root cause, forensic findings, and proof all users were notified.</p>
+        </div>
+        <div class="cs-col">
+          <span class="cs-tag">🏥 Hospital</span>
+          <p>A hospital's server is ransomwared and 5,000 patient records are encrypted/inaccessible. The hospital must immediately notify each patient individually about the breach. Simultaneously, initial notification to the Board. Within 72 hours: detailed report including the hospital's security response, any cybersecurity firm findings, and documented evidence of all patient notifications sent.</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="quick-check">
+      <span class="qc-title">✓ Quick Check — Chapter 6</span>
+      <ol>
+        <li>A company discovers a breach at 9 AM Monday. By when must it file the detailed report with the Board?</li>
+        <li>If only 5 users are affected by a minor breach, does the company still have to notify the Board?</li>
+        <li>What is the maximum penalty for failing to notify the Board or users about a breach?</li>
+      </ol>
+    </div>
+  </div>
+</section>
+
+<!-- ══ CHAPTER 7 ══ -->
+<section class="chapter" id="ch7">
+  <div class="wrap">
+    <span class="ch-label">Chapter 07 · Your Rights</span>
+    <h2>Your Rights as a Data Principal</h2>
+    <p class="chapter-intro">Chapter III (Sections 11–15) is the most empowering chapter for individuals. The Act gives you six enforceable rights over your personal data — and companies must have mechanisms to honour them. You also have duties — because rights come with responsibilities.</p>
+
+    <h3>Your Six Rights <span class="badge badge-teal">Rule 14</span></h3>
+
+    <table class="data-table">
+      <thead><tr><th>Right</th><th>What You Can Do</th><th>Section</th><th>Company's Obligation</th></tr></thead>
+      <tbody>
+        <tr>
+          <td><strong>Right to Information</strong></td>
+          <td>Ask what data a company holds about you, why, and who they've shared it with</td>
+          <td>§11</td>
+          <td>Provide a summary of data processed and identities of all Fiduciaries/Processors who received your data</td>
+        </tr>
+        <tr>
+          <td><strong>Right to Correction</strong></td>
+          <td>Fix wrong, incomplete, or outdated data the company holds</td>
+          <td>§12(1)-(2)</td>
+          <td>Correct inaccurate data, complete incomplete data, update outdated data</td>
+        </tr>
+        <tr>
+          <td><strong>Right to Erasure</strong></td>
+          <td>Ask the company to delete your data</td>
+          <td>§12(3)</td>
+          <td>Must erase unless retention is legally required for the specified purpose</td>
+        </tr>
+        <tr>
+          <td><strong>Right to Grievance Redressal</strong></td>
+          <td>Complain if any right is violated — and get a real response</td>
+          <td>§13</td>
+          <td>Must respond within prescribed period (max 90 days per Rule 14(3)); you must exhaust this before going to the Board</td>
+        </tr>
+        <tr>
+          <td><strong>Right to Nominate</strong></td>
+          <td>Assign someone to exercise your rights if you die or become incapacitated</td>
+          <td>§14</td>
+          <td>Accept nominations via the company's platform</td>
+        </tr>
+        <tr>
+          <td><strong>Right to Withdraw Consent</strong></td>
+          <td>Revoke any consent you previously gave</td>
+          <td>§6(4)</td>
+          <td>Must be as easy as giving consent; company must cease processing within reasonable time</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <div class="rule-callout">
+      <span class="rc-label">📋 Rule 14 — How to Exercise Your Rights</span>
+      <p>Companies must prominently publish on their website/app: (a) the exact means by which you can make a rights request (form, link, email); (b) the identifier they need from you to process it (customer ID, email, account number). The grievance mechanism must respond within 90 days. Nominations can be for one or more individuals.</p>
+    </div>
+
+    <h3>Your Duties as a Data Principal — Section 15</h3>
+    <p>With rights come responsibilities. You, as the Data Principal, must:</p>
+    <ul>
+      <li>Not impersonate another person when providing your data</li>
+      <li>Not suppress material information when providing data for identity documents or government records</li>
+      <li>Not file false or frivolous complaints with a Data Fiduciary or the Board</li>
+      <li>Provide only verifiably authentic information when requesting correction or erasure</li>
+      <li>Comply with all applicable laws while exercising your rights</li>
+    </ul>
+
+    <div class="alert">
+      <span class="al-label">⚠ Penalty for Misusing Your Rights</span>
+      <p>Filing a false or frivolous grievance or complaint can attract a fine of up to <strong>₹10,000</strong> levied by the Board. Rights are real — but so are the consequences of abusing them.</p>
+    </div>
+
+    <div class="case-study">
+      <div class="cs-header">📋 Case Study — Rights in Action</div>
+      <div class="cs-body">
+        <div class="cs-col">
+          <span class="cs-tag">🛒 E-Commerce App</span>
+          <p>You request Flipkart to tell you what data it holds about you (Right to Information). Flipkart must tell you your address, purchase history, and that it shared your delivery address with Ekart (its logistics processor). You then request erasure of your account data. Flipkart must erase it — unless some data must be kept for GST or legal compliance.</p>
+        </div>
+        <div class="cs-col">
+          <span class="cs-tag">🏥 Hospital</span>
+          <p>Your doctor has noted an incorrect diagnosis in your records. You can request correction under Section 12. The hospital must update the record. If your elderly parent is hospitalised and becomes incapacitated, you (previously nominated by them under Section 14) can exercise their data rights on their behalf — including requesting their records or withdrawing consent.</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="quick-check">
+      <span class="qc-title">✓ Quick Check — Chapter 7</span>
+      <ol>
+        <li>You file a grievance with a company. They don't respond for 120 days. Can you now go directly to the Data Protection Board?</li>
+        <li>Under Section 14, who can you nominate to exercise your data rights after your death? Is there a limit to the number of nominees?</li>
+        <li>You request a company to erase your data. They say they need to keep it for GST records for 7 years. Is this a valid refusal?</li>
+      </ol>
+    </div>
+  </div>
+</section>
+
+<!-- ══ CHAPTER 8 ══ -->
+<section class="chapter" id="ch8">
+  <div class="wrap">
+    <span class="ch-label">Chapter 08 · Significant Data Fiduciaries</span>
+    <h2>Significant Data Fiduciaries — Big Companies, Bigger Duties</h2>
+    <p class="chapter-intro">Section 10 (with Rule 13) creates a special tier for large, high-risk companies. Once the Central Government designates you as a Significant Data Fiduciary, you face an entirely different compliance regime — on top of everything else in the law.</p>
+
+    <h3>How Does the Government Decide? — Section 10(1)</h3>
+
+    <div class="flow" style="flex-wrap:wrap;">
+      <div class="flow-box" style="font-size:12px;">Volume of data</div>
+      <div class="flow-arrow">+</div>
+      <div class="flow-box" style="font-size:12px;">Sensitivity of data</div>
+      <div class="flow-arrow">+</div>
+      <div class="flow-box amber" style="font-size:12px;">Risk to citizens' rights</div>
+      <div class="flow-arrow">+</div>
+      <div class="flow-box" style="font-size:12px;">National security risk</div>
+      <div class="flow-arrow">+</div>
+      <div class="flow-box" style="font-size:12px;">Electoral democracy risk</div>
+      <div class="flow-arrow">→</div>
+      <div class="flow-box green" style="font-size:12px;">SDF Notification</div>
+    </div>
+
+    <h3>Additional Obligations of SDFs — Section 10(2) + Rule 13</h3>
+
+    <table class="data-table">
+      <thead><tr><th>Obligation</th><th>Requirement</th><th>Reference</th></tr></thead>
+      <tbody>
+        <tr><td><strong>Data Protection Officer (DPO)</strong></td><td>Must be based in India; reports to Board of Directors (not just the CEO); serves as the Board's contact point for all grievances</td><td>Section 10(2)(a)</td></tr>
+        <tr><td><strong>Independent Data Auditor</strong></td><td>An external (not internal) auditor evaluates compliance — self-certification is not enough</td><td>Section 10(2)(b)</td></tr>
+        <tr><td><strong>Annual DPIA</strong></td><td>Data Protection Impact Assessment every 12 months — assessing risks to users' rights from processing activities</td><td>Rule 13(1)-(2)</td></tr>
+        <tr><td><strong>Annual Audit</strong></td><td>Full compliance audit; significant observations must be submitted to the Board</td><td>Rule 13(1)-(2)</td></tr>
+        <tr><td><strong>Algorithmic Accountability</strong></td><td>Must verify that AI/ML algorithms used for processing do not pose risks to Data Principals' rights</td><td>Rule 13(3)</td></tr>
+        <tr><td><strong>Data Localisation</strong></td><td>Certain data categories (as notified by the Government after committee recommendations) must stay within India</td><td>Rule 13(4)</td></tr>
+      </tbody>
+    </table>
+
+    <div class="highlight">
+      <p><strong>Who will likely be notified as SDFs?</strong> Companies like Meta (Instagram, WhatsApp), Google, Amazon, Flipkart, Ola, Paytm, and major banks are widely expected — though the Government hasn't yet published the official list. The designation can apply to an entire company or just a class of their data processing activities.</p>
+    </div>
+
+    <div class="analogy">
+      <div class="analogy-icon">🏗️</div>
+      <div class="analogy-body">
+        <span class="a-label">Think of it like this</span>
+        <p>Significant Data Fiduciaries are like nuclear power plants — they generate enormous power (value), but their failure affects millions. So they face a different regulatory regime from a regular factory. More inspections, more safety officers, more mandatory reporting. It's not unfair — it's proportionate to the risk.</p>
+      </div>
+    </div>
+
+    <div class="quick-check">
+      <span class="qc-title">✓ Quick Check — Chapter 8</span>
+      <ol>
+        <li>A company's DPO is based in Singapore and reports to the Global Privacy Head (not the Board of Directors). Is this compliant with Section 10(2)(a)?</li>
+        <li>What is the frequency of a Data Protection Impact Assessment for a Significant Data Fiduciary under Rule 13?</li>
+        <li>Why do you think "risk to electoral democracy" was specifically included as a designation factor?</li>
+      </ol>
+    </div>
+  </div>
+</section>
+
+<!-- ══ CHAPTER 9 ══ -->
+<section class="chapter" id="ch9">
+  <div class="wrap">
+    <span class="ch-label">Chapter 09 · Enforcement</span>
+    <h2>The Board, Appeals & Penalties</h2>
+    <p class="chapter-intro">A law without enforcement is just advice. Chapters V–VIII (Sections 18–34, Rules 17–22) create India's data enforcement machinery — a Board with civil court powers, an appellate tribunal, and financial penalties designed to hurt even the largest companies.</p>
+
+    <h3>The Data Protection Board of India — Section 18 + Rules 17-20</h3>
+    <p>The Board is a statutory body with perpetual existence — it can sue and be sued in its own name. Critically, it functions entirely as a <strong>digital office</strong> — all proceedings, from complaint to decision, happen online. No physical court appearances required.</p>
+    <ul>
+      <li><strong>Chairperson</strong>: ₹4.5 Lakh/month; selected by Search Committee chaired by the Cabinet Secretary</li>
+      <li><strong>Members</strong>: ₹4 Lakh/month; selected by Search Committee chaired by MEITY Secretary</li>
+      <li><strong>Term</strong>: 2 years, renewable; compensation cannot be reduced after appointment (protects independence)</li>
+      <li><strong>Inquiry Timeline</strong>: Must complete within 6 months; extendable by 3 months at a time with written reasons (Rule 19(9))</li>
+    </ul>
+
+    <h3>How the Board Works — Section 28</h3>
+
+    <div class="flow" style="flex-wrap:wrap;">
+      <div class="flow-box" style="font-size:12px;">Complaint / Breach Intimation</div>
+      <div class="flow-arrow">→</div>
+      <div class="flow-box amber" style="font-size:12px;">Sufficient Grounds?</div>
+      <div class="flow-arrow">→</div>
+      <div class="flow-box" style="font-size:12px;">Yes → Full Inquiry</div>
+    </div>
+    <br>
+    <div class="flow">
+      <div class="flow-box" style="font-size:12px;">Inquiry (Natural Justice)</div>
+      <div class="flow-arrow">→</div>
+      <div class="flow-box amber" style="font-size:12px;">Opportunity to Be Heard</div>
+      <div class="flow-arrow">→</div>
+      <div class="flow-box green" style="font-size:12px;">Order: Close or Penalise</div>
+    </div>
+
+    <h3>The Board's Powers</h3>
+    <ul>
+      <li>Same powers as a <strong>civil court</strong> — summon people, examine them under oath, require document production</li>
+      <li>Can <strong>request police assistance</strong> if needed during inquiry</li>
+      <li>Can issue <strong>interim directions</strong> during a pending inquiry</li>
+      <li>Can direct parties to <strong>mediation</strong> (Section 31)</li>
+      <li>Can accept a <strong>voluntary undertaking</strong> — a formal company promise to fix things (Section 32)</li>
+      <li><strong>Cannot</strong> enter premises or seize equipment that would affect normal business operations (Section 28(8))</li>
+    </ul>
+
+    <h3>How to File a Complaint</h3>
+    <ol class="styled">
+      <li>First exhaust the company's internal grievance redressal mechanism — you must try this first (Section 13(3))</li>
+      <li>If unsatisfied, file a complaint with the Board digitally via its online portal</li>
+      <li>The Board assesses whether sufficient grounds exist to proceed</li>
+      <li>If yes — formal inquiry begins, following natural justice principles</li>
+      <li>Inquiry completes within 6 months (extendable). Board issues a reasoned order.</li>
+      <li>If aggrieved by the Board's order — appeal to TDSAT within 60 days (Section 29)</li>
+    </ol>
+
+    <h3>The Nuclear Option — Section 37</h3>
+    <p>If the Board has imposed penalties on a company <strong>two or more times</strong> and advises it's in the public interest, the Central Government can direct any intermediary to <strong>block the company's entire website or app</strong> from being accessible in India.</p>
+
+    <div class="alert">
+      <span class="al-label">⚠ This Is Serious</span>
+      <p>Website blocking is the data equivalent of losing your operating licence. For a platform whose entire business model depends on Indian users — this could mean billions in losses overnight. It's designed as the ultimate deterrent for repeat offenders.</p>
+    </div>
+
+    <h3>The Penalty Schedule</h3>
+
+    <div class="penalty-item">
+      <div class="penalty-amount">Up to ₹250 Cr</div>
+      <div class="penalty-desc"><strong>Failure to implement reasonable security safeguards</strong> (Section 8(5), Rule 6) — the highest penalty. Poor security leading to a breach is the most serious violation because it harms millions of people at once.</div>
+    </div>
+    <div class="penalty-item">
+      <div class="penalty-amount">Up to ₹200 Cr</div>
+      <div class="penalty-desc"><strong>Failure to notify the Board or affected users about a breach</strong> (Section 8(6), Rule 7) — hiding a breach is treated almost as seriously as causing one.</div>
+    </div>
+    <div class="penalty-item">
+      <div class="penalty-amount">Up to ₹200 Cr</div>
+      <div class="penalty-desc"><strong>Violation of children's data rules</strong> (Section 9, Rules 10-12) — strong protection for the most vulnerable.</div>
+    </div>
+    <div class="penalty-item">
+      <div class="penalty-amount">Up to ₹150 Cr</div>
+      <div class="penalty-desc"><strong>Breach of Significant Data Fiduciary obligations</strong> (Section 10, Rule 13) — the extra rules come with extra consequences.</div>
+    </div>
+    <div class="penalty-item">
+      <div class="penalty-amount">Up to ₹50 Cr</div>
+      <div class="penalty-desc"><strong>Any other breach</strong> of the Act's provisions — a catch-all for violations not specifically listed above.</div>
+    </div>
+    <div class="penalty-item">
+      <div class="penalty-amount">Up to ₹10,000</div>
+      <div class="penalty-desc"><strong>Breach of duties by Data Principal</strong> (Section 15) — for filing false or frivolous complaints, impersonation, or submitting false information.</div>
+    </div>
+
+    <div class="analogy">
+      <div class="analogy-icon">⚖️</div>
+      <div class="analogy-body">
+        <span class="a-label">Think of it like this</span>
+        <p>The penalty structure is like traffic fines — calibrated by the danger you caused. Drunk driving causing an accident (security breach due to negligence) costs the most. Fleeing the scene (hiding the breach) is the next tier. Minor infractions cost less. The severity is proportionate to real-world harm.</p>
+      </div>
+    </div>
+
+    <div class="quick-check">
+      <span class="qc-title">✓ Quick Check — Chapter 9</span>
+      <ol>
+        <li>An e-commerce company suffers a breach affecting 2 crore customers but doesn't notify them or the Board for 2 weeks. Which penalty bracket applies, and what is the maximum fine?</li>
+        <li>You receive a Board order you disagree with. How many days do you have to appeal, and which tribunal do you appeal to?</li>
+        <li>Can the Board walk into a company's office and seize its servers during an inquiry?</li>
+      </ol>
+    </div>
+  </div>
+</section>
+
+<!-- ══ CHAPTER 10 ══ -->
+<section class="chapter" id="ch10">
+  <div class="wrap">
+    <span class="ch-label">Chapter 10 · Exemptions</span>
+    <h2>Exemptions — When the Law Steps Back</h2>
+    <p class="chapter-intro">Section 17 (with Rule 16) lists situations where major parts of the Act don't apply. These are not loopholes — they reflect genuine practical realities: law enforcement needs to investigate crimes without tipping off suspects; researchers need to analyse data without getting individual consent from every data point.</p>
+
+    <h3>Type A — Specific Activity Exemptions (Section 17(1))</h3>
+    <p>Chapters II and III obligations don't apply to processing done for:</p>
+    <ul>
+      <li>Enforcing a <strong>legal right or claim</strong> (e.g., a bank processing loan defaulter's financial data to recover a debt)</li>
+      <li>Processing by <strong>courts or tribunals</strong> for judicial/quasi-judicial functions</li>
+      <li><strong>Criminal investigation, prosecution</strong>, or prevention of offences</li>
+      <li>Data of <strong>non-Indian Data Principals</strong> processed under contracts with foreign persons by Indian companies</li>
+      <li><strong>Corporate mergers, demergers, or restructurings</strong> approved by a court</li>
+    </ul>
+
+    <h3>Type B — State & Research Exemptions (Section 17(2), Rule 16)</h3>
+    <p>The entire Act doesn't apply to:</p>
+    <ul>
+      <li>Processing by designated <strong>government instrumentalities</strong> for sovereignty, national security, foreign relations, or public order</li>
+      <li>Processing for <strong>research, archiving, or statistical purposes</strong> — <em>if</em> the data isn't used for individual decisions and follows the standards in Second Schedule (Rule 16)</li>
+    </ul>
+
+    <div class="rule-callout">
+      <span class="rc-label">📋 Rule 16 — Research Exemption Standards (Second Schedule)</span>
+      <p>Research processing must: (a) be lawful; (b) be limited to necessary data; (c) be accurate; (d) be retained only as long as needed for research; (e) use reasonable security safeguards; (f) give the Data Principal information about who is processing and how to contact them. The research exemption is real — but it's not a free pass.</p>
+    </div>
+
+    <h3>Type C — Startup Exemptions (Section 17(3))</h3>
+    <p>The government can notify startups and smaller companies as exempt from:</p>
+    <ul>
+      <li>Section 5 — notice requirements</li>
+      <li>Section 8(3) and 8(7) — data accuracy and erasure duties</li>
+      <li>Sections 10 and 11 — SDF obligations and right to information</li>
+    </ul>
+
+    <div class="highlight">
+      <p><strong>Why startups?</strong> Requiring a 3-person startup to have the same compliance infrastructure as a Fortune 500 company would kill innovation. The exemption is proportionate — lighter obligations for lower-risk, smaller-scale operations. But it's temporary — the Government reviews exemptions, and growing companies lose them.</p>
+    </div>
+
+    <div class="ba-grid">
+      <div class="ba-box before">
+        <span class="ba-label">⚠ Criticism of Exemptions</span>
+        <p>Several major Indian data breaches have come from small, fast-growing companies that didn't invest in security early. The startup exemption may create a "privacy risk nursery" where vulnerable users interact with under-regulated companies.</p>
+      </div>
+      <div class="ba-box after">
+        <span class="ba-label">✓ Defence of Exemptions</span>
+        <p>Proportionate regulation is good regulation. A blanket GDPR-style compliance regime on day-one startups would drive innovation offshore. The exemption buys time — not permanent immunity.</p>
+      </div>
+    </div>
+
+    <div class="quick-check">
+      <span class="qc-title">✓ Quick Check — Chapter 10</span>
+      <ol>
+        <li>A journalist builds a database of court judgments for legal research — anonymised, never used for individual decisions. Does the DPDPA fully apply?</li>
+        <li>A government ministry processes citizen data for "public order purposes" without any safeguards. Which sub-section exempts this, and what are the concerns?</li>
+        <li>Can a startup be permanently exempt from Section 5 notice requirements, or is the exemption time-limited?</li>
+      </ol>
+    </div>
+  </div>
+</section>
+
+<!-- ══ CHAPTER 11 ══ -->
+<section class="chapter" id="ch11">
+  <div class="wrap">
+    <span class="ch-label">Chapter 11 · Old vs New</span>
+    <h2>Old IT Act vs New DPDP 2025 Rules — What Changed?</h2>
+    <p class="chapter-intro">For over a decade, India relied on Section 43A of the IT Act, 2000 and the IT (Reasonable Security Practices) Rules, 2011 for data protection. The DPDPA 2023 replaces this framework entirely. Here is a side-by-side comparison of what changed.</p>
+
+    <table class="data-table">
+      <thead><tr><th>Topic</th><th><span class="tag red">Old IT Act / IT Rules 2011</span></th><th><span class="tag green">New DPDP Act 2023 + Rules 2025</span></th></tr></thead>
+      <tbody>
+        <tr>
+          <td><strong>Consent Framework</strong></td>
+          <td>No single consent framework; implied or contractual</td>
+          <td>Free, Specific, Informed, Unconditional, Unambiguous consent with detailed notice (Section 6, Rule 3)</td>
+        </tr>
+        <tr>
+          <td><strong>Breach Notification</strong></td>
+          <td>No mandatory notification timelines</td>
+          <td>Immediate user notification + initial Board notification; 72-hour detailed report (Rule 7)</td>
+        </tr>
+        <tr>
+          <td><strong>Children's Data</strong></td>
+          <td>No dedicated children's protection</td>
+          <td>Parental consent required; no tracking/profiling; stringent verification (Section 9, Rules 10-12)</td>
+        </tr>
+        <tr>
+          <td><strong>Right to Erasure</strong></td>
+          <td>Not explicitly defined</td>
+          <td>Explicit right + automatic deletion after purpose served (Section 8(7), 12(3), Rule 8)</td>
+        </tr>
+        <tr>
+          <td><strong>Consent Withdrawal</strong></td>
+          <td>No clear mechanism</td>
+          <td>Withdrawal must be as easy as giving consent (Section 6(4))</td>
+        </tr>
+        <tr>
+          <td><strong>Data Localisation</strong></td>
+          <td>Limited (RBI/SEBI sector-specific)</td>
+          <td>SDFs may face localisation for notified data categories (Rule 13(4))</td>
+        </tr>
+        <tr>
+          <td><strong>Grievance Redressal</strong></td>
+          <td>Consumer court or IT adjudicators</td>
+          <td>Mandatory company mechanism + Data Protection Board (Section 13, 18, Rule 14)</td>
+        </tr>
+        <tr>
+          <td><strong>Maximum Penalty</strong></td>
+          <td>Up to ₹5 Crore under IT Act Section 43A</td>
+          <td>Up to ₹250 Crore (Schedule, Item 1)</td>
+        </tr>
+        <tr>
+          <td><strong>Consent Manager</strong></td>
+          <td>Did not exist</td>
+          <td>New registered intermediary category (Section 2(g), Rule 4, First Schedule)</td>
+        </tr>
+        <tr>
+          <td><strong>Data Deletion Obligation</strong></td>
+          <td>No explicit deletion obligation</td>
+          <td>Mandatory erasure when purpose served or consent withdrawn (Section 8(7), Rule 8)</td>
+        </tr>
+        <tr>
+          <td><strong>Regulator</strong></td>
+          <td>IT Adjudicator under Ministry of IT</td>
+          <td>Data Protection Board of India — independent digital-first statutory body (Section 18, Rules 17-20)</td>
+        </tr>
+        <tr>
+          <td><strong>Section 43A IT Act</strong></td>
+          <td>Required compensation for data breach due to negligence</td>
+          <td><strong>DELETED</strong> — Section 44(2) of the DPDPA removes it entirely</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <div class="alert">
+      <span class="al-label">⚠ What Was Actually Deleted</span>
+      <p>Section 43A of the IT Act (the compensation provision for data breaches) was removed when the DPDPA commenced. Section 44(2)(a) of the DPDPA formally omits it. The DPDPA is now the exclusive framework for personal data protection in India.</p>
+    </div>
+
+    <div class="quick-check">
+      <span class="qc-title">✓ Quick Check — Chapter 11</span>
+      <ol>
+        <li>Under the old IT Act, what was the maximum penalty for a data breach? How does it compare to the DPDPA?</li>
+        <li>Which section of the DPDPA formally deletes Section 43A of the IT Act?</li>
+        <li>Did the old IT framework require companies to notify users of a data breach? What does the DPDPA require instead?</li>
+      </ol>
+    </div>
+  </div>
+</section>
+
+<!-- ══ CHAPTER 12 ══ -->
+<section class="chapter" id="ch12">
+  <div class="wrap">
+    <span class="ch-label">Chapter 12 · Compliance</span>
+    <h2>Compliance Checklists — What Companies Must Actually Do</h2>
+    <p class="chapter-intro">Whether you're building a startup, managing compliance at a corporation, or studying for an exam — this chapter converts the entire law into actionable checklists. Every item maps to a specific section or rule.</p>
+
+    <h3>General Compliance Checklist — All Data Fiduciaries</h3>
+    <div class="checklist">
+      <div class="checklist-item"><div class="ci-box"></div><div>Draft a plain-language, itemised consent notice in English and Eighth Schedule languages, understandable without cross-referencing other documents.</div><span class="ci-ref">Rule 3</span></div>
+      <div class="checklist-item"><div class="ci-box"></div><div>Obtain free, specific, informed, unconditional, and unambiguous consent before collecting personal data — no pre-ticked boxes.</div><span class="ci-ref">Section 6</span></div>
+      <div class="checklist-item"><div class="ci-box"></div><div>Build a consent withdrawal mechanism that is as easy to use as the consent-giving process.</div><span class="ci-ref">Section 6(4)</span></div>
+      <div class="checklist-item"><div class="ci-box"></div><div>Implement encryption or masking, access controls, monitoring logs, data backups, and 1-year log retention as minimum security safeguards.</div><span class="ci-ref">Rule 6</span></div>
+      <div class="checklist-item"><div class="ci-box"></div><div>Establish a grievance redressal mechanism; respond to all grievances within 90 days; publish the mechanism prominently on website/app.</div><span class="ci-ref">Section 13 + Rule 14(3)</span></div>
+      <div class="checklist-item"><div class="ci-box"></div><div>Publish business contact information of the DPO or designated contact person on website/app prominently.</div><span class="ci-ref">Section 8(9) + Rule 9</span></div>
+      <div class="checklist-item"><div class="ci-box"></div><div>Erase data when purpose is served or consent withdrawn; direct all Data Processors to erase the same data.</div><span class="ci-ref">Section 8(7)</span></div>
+      <div class="checklist-item"><div class="ci-box"></div><div>Send users a 48-hour advance warning before erasing their inactive data.</div><span class="ci-ref">Rule 8(2)</span></div>
+      <div class="checklist-item"><div class="ci-box"></div><div>Ensure all Data Processor contracts include data security obligations and safeguard requirements.</div><span class="ci-ref">Section 8(2) + Rule 6(1)(f)</span></div>
+      <div class="checklist-item"><div class="ci-box"></div><div>Set up a breach response protocol: immediately notify users and Board (initial), follow up with detailed Board report within 72 hours.</div><span class="ci-ref">Rule 7</span></div>
+    </div>
+
+    <h3>Children's Data Compliance Checklist</h3>
+    <div class="checklist">
+      <div class="checklist-item"><div class="ci-box"></div><div>Implement age detection — do not rely on self-declaration of age as sufficient.</div><span class="ci-ref">Section 9 + Rule 10</span></div>
+      <div class="checklist-item"><div class="ci-box"></div><div>Build a parental consent verification flow that confirms the parent is an identifiable adult via existing account data, government ID, or DigiLocker token.</div><span class="ci-ref">Rule 10</span></div>
+      <div class="checklist-item"><div class="ci-box"></div><div>Disable all behavioural tracking, profiling, and targeted advertising for users identified as children.</div><span class="ci-ref">Section 9(3)</span></div>
+      <div class="checklist-item"><div class="ci-box"></div><div>Restrict child data processing strictly to the specific exempted purpose — healthcare, education, or safety (as applicable).</div><span class="ci-ref">Fourth Schedule</span></div>
+      <div class="checklist-item"><div class="ci-box"></div><div>Document and maintain records of all parental consents for regulatory evidence.</div><span class="ci-ref">Rule 10</span></div>
+    </div>
+
+    <h3>Significant Data Fiduciary Checklist</h3>
+    <div class="checklist">
+      <div class="checklist-item"><div class="ci-box"></div><div>Appoint a DPO who is based in India and reports directly to the Board of Directors (not just the CEO or Privacy Team).</div><span class="ci-ref">Section 10(2)(a)</span></div>
+      <div class="checklist-item"><div class="ci-box"></div><div>Appoint an independent external data auditor (not an internal team).</div><span class="ci-ref">Section 10(2)(b)</span></div>
+      <div class="checklist-item"><div class="ci-box"></div><div>Conduct an annual Data Protection Impact Assessment; submit significant observations to the Board.</div><span class="ci-ref">Rule 13(1)-(2)</span></div>
+      <div class="checklist-item"><div class="ci-box"></div><div>Conduct an annual compliance audit; submit significant observations to the Board.</div><span class="ci-ref">Rule 13(1)-(2)</span></div>
+      <div class="checklist-item"><div class="ci-box"></div><div>Review all AI/ML algorithms used for data processing for risks to Data Principal rights.</div><span class="ci-ref">Rule 13(3)</span></div>
+      <div class="checklist-item"><div class="ci-box"></div><div>Monitor Government notifications for data localisation requirements; comply within notified timelines.</div><span class="ci-ref">Rule 13(4)</span></div>
+    </div>
+
+    <div class="quick-check">
+      <span class="qc-title">✓ Final Knowledge Check — Chapter 12</span>
+      <ol>
+        <li>A company's privacy notice says: "We collect your data for our business purposes — see our full Privacy Policy." Is this Rule 3 compliant? What is missing?</li>
+        <li>An SDF appoints an internal compliance officer as its Data Protection Officer. Is this Section 10(2)(b) compliant?</li>
+        <li>A Data Principal inactive for 2.5 years on an e-commerce platform with 3 crore users — should the platform erase the data yet?</li>
+      </ol>
+    </div>
+  </div>
+</section>
+
+<!-- ══ TAKEAWAYS ══ -->
+<section class="takeaways">
+  <div class="wrap">
+    <span class="sec-label">§ Summary</span>
+    <h2>12 Golden Takeaways</h2>
+    <div class="tk-grid">
+      <div class="tk-card">
+        <div class="tk-num">01</div>
+        <p><strong>Your data belongs to you.</strong> The Act's foundational principle: you are the Data Principal — the data is about you, and you have ultimate rights over it, including to access, correct, erase, and nominate someone to exercise these rights after death.</p>
+      </div>
+      <div class="tk-card">
+        <div class="tk-num">02</div>
+        <p><strong>Consent must be FSIUU.</strong> Free, Specific, Informed, Unconditional, Unambiguous. The notice must itemise every piece of data and purpose separately. If any pillar is missing, the consent is invalid — and the data cannot be processed.</p>
+      </div>
+      <div class="tk-card">
+        <div class="tk-num">03</div>
+        <p><strong>The notice must stand alone.</strong> Rule 3 means "see our Privacy Policy" is no longer enough. The consent notice must be self-contained, plain-language, and available in Eighth Schedule languages.</p>
+      </div>
+      <div class="tk-card">
+        <div class="tk-num">04</div>
+        <p><strong>Opt-out must equal opt-in.</strong> Withdrawing consent must be as easy as giving it. If you consented via one tap — withdrawal must also be one tap. The law requires this symmetry explicitly.</p>
+      </div>
+      <div class="tk-card">
+        <div class="tk-num">05</div>
+        <p><strong>Delete data, keep the logs.</strong> Data must be erased when the purpose is served. But logs of processing must be retained for at least 1 year. And inactive large-platform users' data must be erased after 3 years.</p>
+      </div>
+      <div class="tk-card">
+        <div class="tk-num">06</div>
+        <p><strong>Breaches must be reported — fast.</strong> Notify users immediately. Notify the Board immediately (initial) and with a detailed report within 72 hours. Hiding a breach costs up to ₹200 crore.</p>
+      </div>
+      <div class="tk-card">
+        <div class="tk-num">07</div>
+        <p><strong>Children get maximum protection.</strong> No tracking, no targeted ads, and mandatory verified parental consent. "Verifiable" means actual identity verification — not a self-declaration or a checkbox. Rule 10 leaves no wiggle room.</p>
+      </div>
+      <div class="tk-card">
+        <div class="tk-num">08</div>
+        <p><strong>Companies can't hide behind processors.</strong> If your cloud vendor leaks data, the company that hired them is still fully responsible. The Data Fiduciary is accountable for everything the Data Processor does. (Section 8(1))</p>
+      </div>
+      <div class="tk-card">
+        <div class="tk-num">09</div>
+        <p><strong>Big companies face bigger duties.</strong> Significant Data Fiduciaries must have a DPO based in India reporting to the Board of Directors, an independent external auditor, annual DPIAs and audits, and algorithmic accountability checks.</p>
+      </div>
+      <div class="tk-card">
+        <div class="tk-num">10</div>
+        <p><strong>The Board is the last resort.</strong> You must first try to resolve complaints with the company. Only after exhausting internal grievance redressal can you escalate to the Board. The Board then has 6 months to complete its inquiry.</p>
+      </div>
+      <div class="tk-card">
+        <div class="tk-num">11</div>
+        <p><strong>Repeat offenders face the nuclear option.</strong> Penalised twice? The government can block the entire platform from being accessible in India under Section 37 — the data equivalent of losing your operating licence.</p>
+      </div>
+      <div class="tk-card">
+        <div class="tk-num">12</div>
+        <p><strong>Section 43A of the IT Act is gone.</strong> The DPDPA is now the exclusive personal data protection law in India. The maximum penalty has jumped from ₹5 Crore to <strong>₹250 Crore</strong> — a 50x increase designed to make even the largest companies take notice.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══ THINK ══ -->
+<section class="think">
+  <div class="wrap">
+    <span class="sec-label">§ Go Deeper</span>
+    <h2>5 "Think About It" Questions</h2>
+    <ul class="think-list">
+      <li><span class="qn">Q1</span>The Act uses the term "reasonable security safeguards" — but leaves the definition to Rule 6. Rule 6 sets floors (encryption, access controls, logs, backups). For a small-town doctor who keeps digital patient records, is Rule 6 compliance realistic without significant IT investment? Should there be a tier-based compliance system based on company size and data sensitivity? Argue both sides.</li>
+      <li><span class="qn">Q2</span>Section 17(2)(a) allows the government to exempt its own instrumentalities from the Act's obligations for national security. Critics argue this creates a double standard — the government asks companies to protect citizens' data while exempting itself from the same rules. Is this justified? What independent oversight mechanisms would you design to prevent abuse of this exemption?</li>
+      <li><span class="qn">Q3</span>The DPDPA doesn't create categories of sensitive personal data (health, financial, biometric, religious) the way GDPR does — all personal data gets the same base protection. Is this a strength (simpler law, no debates about what's "sensitive") or a weakness (health data and your name deserve different protection)? What categories, if any, should India specifically elevate?</li>
+      <li><span class="qn">Q4</span>Rule 8 requires large e-commerce and social media platforms to erase inactive users' data after 3 years. But what about users in smaller cities who access the internet infrequently — could they lose their accounts and data because of a 3-year inactivity rule that doesn't account for digital access inequality? How would you redesign this rule?</li>
+      <li><span class="qn">Q5</span>The Consent Manager is a new and powerful intermediary — a single platform that manages your consent across multiple companies. But a rogue Consent Manager could theoretically see all your data relationships in one place. The law says they cannot read the data itself — only manage consent. Is this architectural guarantee sufficient? Who watches the Consent Manager? Design your own accountability framework for them.</li>
+    </ul>
+  </div>
+</section>
+
+<footer>
+  <div>DPDP ACT 2023 READ WITH DPDP RULES 2025 · COMPLETE STUDENT HANDGUIDE</div>
+  <div>Act No. 22 of 2023 · Assented: 11 August 2023 · Rules: G.S.R. 846(E) · Notified: 13 November 2025</div>
+  <div>Ministry of Electronics and Information Technology · Government of India</div>
+  <div style="margin-top:8px;font-size:10px;opacity:0.6;">This guide is for educational purposes only and does not constitute legal advice. For legal compliance, always refer to the official Gazette notifications of the Act and the Rules.</div>
+</footer>
+
+</body>
+</html>
